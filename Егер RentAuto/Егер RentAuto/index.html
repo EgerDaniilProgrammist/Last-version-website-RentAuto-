@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rentcars — аренда автомобилей</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/variables.css">
+</head>
+<body>
+   <header class="header" id="header">
+        <div class="container header__inner">
+            <a href="#header" class="header__logo">
+                <span>◈</span> RENTCARS
+            </a>
+            <nav class="header__nav">
+                <a href="#header">Home</a>
+                <a href="#deals">Rental deals</a>
+                <a href="#how">How it work</a>
+                <a href="#why">Why choose us</a>
+            </nav>
+            <div class="header__buttons">
+                <a href="#" class="button__sign">Sign in</a>
+                <a href="#" class="button">Sign up</a>
+            </div>
+
+        </div>
+    </header>
+    <main>
+    <section class="hero">
+        <div class="container hero__inner">
+            <div class="hero__content">
+                <h1>
+                    Find, book and
+                    rent a car <span>Easily</span>
+                </h1>
+                <p>
+                    Get a car wherever and whenever you
+                    need it with your iOS and Android device.
+                </p>
+                <div class="hero__buttons">
+                    <a href="#">Google Play</a>
+                    <a href="#">App Store</a>
+                </div>
+            </div>
+            <div class="hero__image">
+                <img src="img/car 2 1 .png" alt="Blue sports car">
+            </div>
+        </div>
+    </section>
+    <div class="booking">
+        <div class="booking_item">
+            <div class="booking_icon"></div>
+            <div class="booking_info">
+                <h3 class="booking_title">Location</h3>
+                <input class="booking_input" type="text" placeholder="search you">
+            </div>
+        </div>
+    <div class="booking_item">
+        <div class="booking_icon"></div>
+        <div class="booking_info">
+            <h3 class="booking_title">Pickup date</h3>
+            <input class="booking_input" type="date" placeholder="pickup date">
+        </div>
+    </div>
+    <div class="booking_item">
+        <div class="booking_icon"></div>
+        <div class="booking_info">
+            <h3 class="booking_title">Return date</h3>
+            <input class="booking_input" type="date" placeholder="return date">
+        </div>
+    </div>
+    <button class="booking_button" type="button">Search</button>
+    </div>
+<section class="steps" id="how">
+    <div class="container">
+
+        <div class="steps_label">HOW IT WORK</div>
+        <h2 class="steps_title">
+            Rent with following 3 working steps
+        </h2>
+        <div class="steps_list">
+            <div class="steps_item">
+                <div class="steps_icon">
+                    <svg viewBox="0 0 24 24" fill="none"
+                         stroke="currentColor" stroke-width="2"
+                         stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/>
+                        <circle cx="12" cy="10" r="2.5"/>
+                    </svg>
+                </div>
+                <h3>Choose location</h3>
+                <p>Choose your and find your best car</p>
+            </div>
+            <div class="steps_item">
+                <div class="steps_icon">
+                    <svg viewBox="0 0 24 24" fill="none"
+                         stroke="currentColor" stroke-width="2"
+                         stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="4" width="18" height="17" rx="2"/>
+                        <path d="M16 2v4M8 2v4M3 10h18"/>
+                        <path d="m9 15 2 2 4-4"/>
+                    </svg>
+                </div>
+                <h3>Pick-up date</h3>
+                <p>Select your pick up date and time to book your car</p>
+            </div>
+            <div class="steps_item">
+                <div class="steps_icon">
+                    <svg viewBox="0 0 24 24" fill="none"
+                         stroke="currentColor" stroke-width="2"
+                         stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M5 17h14l1-6-2-5H6l-2 5 1 6Z"/>
+                        <path d="M4 11h16M7 17v2m10-2v2"/>
+                        <circle cx="8" cy="14" r="1"/>
+                        <circle cx="16" cy="14" r="1"/>
+                    </svg>
+                </div>
+                <h3>Book your car</h3>
+                <p>Book your car and we will deliver it directly to you</p>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="brands-section">
+    <div class="brands-carousel">
+        <div class="brands-track">
+            <div class="brand-item">
+                <svg viewBox="0 0 160 40" fill="none">
+                    <text x="0" y="30" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#4a5568" letter-spacing="2">HONDA</text>
+                </svg>
+            </div>
+            <div class="brand-item">
+                <svg viewBox="0 0 200 40" fill="none">
+                    <text x="0" y="30" font-family="Georgia, serif" font-size="26" font-weight="bold" fill="#4a5568" letter-spacing="3">JAGUAR</text>
+                </svg>
+            </div>
+            <div class="brand-item">
+                <svg viewBox="0 0 120 40" fill="none">
+                    <circle cx="60" cy="20" r="18" stroke="#4a5568" stroke-width="2" fill="none"/>
+                    <text x="60" y="24" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#4a5568" text-anchor="middle" letter-spacing="1">NISSAN</text>
+                </svg>
+            </div>
+            <div class="brand-item">
+                <svg viewBox="0 0 180 40" fill="none">
+                    <text x="0" y="28" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#4a5568" letter-spacing="8">VOLVO</text>
+                </svg>
+            </div>
+            <div class="brand-item">
+                <svg viewBox="0 0 120 40" fill="none">
+                    <circle cx="22" cy="20" r="14" stroke="#4a5568" stroke-width="3" fill="none"/>
+                    <circle cx="44" cy="20" r="14" stroke="#4a5568" stroke-width="3" fill="none"/>
+                    <circle cx="66" cy="20" r="14" stroke="#4a5568" stroke-width="3" fill="none"/>
+                    <circle cx="88" cy="20" r="14" stroke="#4a5568" stroke-width="3" fill="none"/>
+                </svg>
+            </div>
+            <div class="brand-item">
+                <svg viewBox="0 0 140 40" fill="none">
+                    <circle cx="20" cy="20" r="16" stroke="#4a5568" stroke-width="2" fill="none"/>
+                    <path d="M20 8 L20 32" stroke="#4a5568" stroke-width="2"/>
+                    <path d="M14 14 L26 14" stroke="#4a5568" stroke-width="2"/>
+                    <text x="45" y="28" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#4a5568" letter-spacing="2">ACURA</text>
+                </svg>
+            </div>
+            <div class="brand-item">
+                <svg viewBox="0 0 160 40" fill="none">
+                    <text x="0" y="30" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#4a5568" letter-spacing="2">HONDA</text>
+                </svg>
+            </div>
+            <div class="brand-item">
+                <svg viewBox="0 0 200 40" fill="none">
+                    <text x="0" y="30" font-family="Georgia, serif" font-size="26" font-weight="bold" fill="#4a5568" letter-spacing="3">JAGUAR</text>
+                </svg>
+            </div>
+            <div class="brand-item">
+                <svg viewBox="0 0 120 40" fill="none">
+                    <circle cx="60" cy="20" r="18" stroke="#4a5568" stroke-width="2" fill="none"/>
+                    <text x="60" y="24" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#4a5568" text-anchor="middle" letter-spacing="1">NISSAN</text>
+                </svg>
+            </div>
+            <div class="brand-item">
+                <svg viewBox="0 0 180 40" fill="none">
+                    <text x="0" y="28" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#4a5568" letter-spacing="8">VOLVO</text>
+                </svg>
+            </div>
+            <div class="brand-item">
+                <svg viewBox="0 0 120 40" fill="none">
+                    <circle cx="22" cy="20" r="14" stroke="#4a5568" stroke-width="3" fill="none"/>
+                    <circle cx="44" cy="20" r="14" stroke="#4a5568" stroke-width="3" fill="none"/>
+                    <circle cx="66" cy="20" r="14" stroke="#4a5568" stroke-width="3" fill="none"/>
+                    <circle cx="88" cy="20" r="14" stroke="#4a5568" stroke-width="3" fill="none"/>
+                </svg>
+            </div>
+            <div class="brand-item">
+                <svg viewBox="0 0 140 40" fill="none">
+                    <circle cx="20" cy="20" r="16" stroke="#4a5568" stroke-width="2" fill="none"/>
+                    <path d="M20 8 L20 32" stroke="#4a5568" stroke-width="2"/>
+                    <path d="M14 14 L26 14" stroke="#4a5568" stroke-width="2"/>
+                    <text x="45" y="28" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#4a5568" letter-spacing="2">ACURA</text>
+                </svg>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="why" id="why">
+    <div class="why_inner">
+        <div class="why_image">
+            <img src="img/Audi 1.png" alt="Audi R8">
+        </div>
+
+        <div class="why_content">
+            <div class="why_label">WHY CHOOSE US</div>
+            <h2 class="why_title">
+                We offer the best experience
+                with our rental deals
+            </h2>
+            <div class="why_list">
+                <div class="why_item">
+                    <div class="why_icon">
+                        <svg viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8Z"/>
+                            <circle cx="7.5" cy="7.5" r="1"/>
+                        </svg>
+                    </div>
+                    <div class="why_info">
+                        <h3>Best price guaranteed</h3>
+                        <p>Find a lower price? We'll refund you 100% of the difference.</p>
+                    </div>
+                </div>
+                <div class="why_item">
+                    <div class="why_icon">
+                        <svg viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="8" r="4"/>
+                            <path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/>
+                        </svg>
+                    </div>
+                    <div class="why_info">
+                        <h3>Experience driver</h3>
+                        <p>Don't have driver? Don't worry, we have many experienced driver for you.</p>
+                    </div>
+                </div>
+                <div class="why_item">
+                    <div class="why_icon">
+                        <svg viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="9"/>
+                            <path d="M12 7v5l3 2"/>
+                        </svg>
+                    </div>
+                    <div class="why_info">
+                        <h3>24 hour car delivery</h3>
+                        <p>Book your car anytime and we will deliver it directly to you.</p>
+                    </div>
+                </div>
+                <div class="why_item">
+                    <div class="why_icon">
+                        <svg viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 14v-2a8 8 0 0 1 16 0v2"/>
+                            <rect x="2" y="14" width="4" height="6" rx="1"/>
+                            <rect x="18" y="14" width="4" height="6" rx="1"/>
+                            <path d="M20 20c0 1-2 2-6 2"/>
+                        </svg>
+                    </div>
+                    <div class="why_info">
+                        <h3>24/7 technical support</h3>
+                        <p>Have a question? Contact Rentcars support any time when you have problem.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="cars" id="deals">
+    <div class="container">
+        <div class="cars_label">POPULAR RENTAL DEALS</div>
+        <h2 class="cars_title">Most popular cars rental deals</h2>
+        <div class="cars_list">
+            <article class="cars_item">
+                <div class="cars_photo">
+                    <img src="img/jaguar.png" alt="Jaguar XE L P250">
+                </div>
+                <h3 class="cars_name">Jaguar XE L P250</h3>
+                <div class="cars_rating">
+                    <span class="cars_star">★</span>
+                    <b>4.8</b>
+                    <span>(2,436 reviews)</span>
+                </div>
+                <ul class="cars_specs">
+                    <li><span class="cars_spec-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg></span>4 Passengers</li>
+                    <li><span class="cars_spec-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2"/><circle cx="18" cy="6" r="2"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/><path d="M6 8v8M18 8v3a2 2 0 0 1-2 2H8"/></svg></span>Auto</li>
+                    <li><span class="cars_spec-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M4.9 7l14.2 10M4.9 17 19.1 7"/></svg></span>Air Conditioning</li>
+                    <li><span class="cars_spec-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M4 12h16M14 8h2"/></svg></span>4 Doors</li>
+                </ul>
+                <div class="cars_price">
+                    <span>Price</span>
+                    <p><b>$1,800</b> / day</p>
+                </div>
+                <a href="#" class="cars_button">Rent Now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </article>
+            <article class="cars_item">
+                <div class="cars_photo">
+                    <img src="img/Audi 1.png" alt="Audi R8">
+                </div>
+                <h3 class="cars_name">Audi R8</h3>
+                <div class="cars_rating">
+                    <span class="cars_star">★</span>
+                    <b>4.6</b>
+                    <span>(1,936 reviews)</span>
+                </div>
+                <ul class="cars_specs">
+                    <li><span class="cars_spec-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg></span>2 Passengers</li>
+                    <li><span class="cars_spec-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2"/><circle cx="18" cy="6" r="2"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/><path d="M6 8v8M18 8v3a2 2 0 0 1-2 2H8"/></svg></span>Auto</li>
+                    <li><span class="cars_spec-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M4.9 7l14.2 10M4.9 17 19.1 7"/></svg></span>Air Conditioning</li>
+                    <li><span class="cars_spec-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M4 12h16M14 8h2"/></svg></span>2 Doors</li>
+                </ul>
+                <div class="cars_price">
+                    <span>Price</span>
+                    <p><b>$2,100</b> / day</p>
+                </div>
+                <a href="#" class="cars_button">Rent Now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </article>
+            <article class="cars_item">
+                <div class="cars_photo">
+                    <img src="img/BMW.png" alt="BMW M3">
+                </div>
+                <h3 class="cars_name">BMW M3</h3>
+                <div class="cars_rating">
+                    <span class="cars_star">★</span>
+                    <b>4.5</b>
+                    <span>(2,036 reviews)</span>
+                </div>
+                <ul class="cars_specs">
+                    <li><span class="cars_spec-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg></span>4 Passengers</li>
+                    <li><span class="cars_spec-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2"/><circle cx="18" cy="6" r="2"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/><path d="M6 8v8M18 8v3a2 2 0 0 1-2 2H8"/></svg></span>Auto</li>
+                    <li><span class="cars_spec-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M4.9 7l14.2 10M4.9 17 19.1 7"/></svg></span>Air Conditioning</li>
+                    <li><span class="cars_spec-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M4 12h16M14 8h2"/></svg></span>4 Doors</li>
+                </ul>
+                <div class="cars_price">
+                    <span>Price</span>
+                    <p><b>$1,600</b> / day</p>
+                </div>
+                <a href="#" class="cars_button">Rent Now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </article>
+            <article class="cars_item">
+                <div class="cars_photo">
+                    <img src="img/Lamba.png" alt="Lamborghini Huracan">
+                </div>
+                <h3 class="cars_name">Lamborghini Huracan</h3>
+                <div class="cars_rating">
+                    <span class="cars_star">★</span>
+                    <b>4.3</b>
+                    <span>(2,236 reviews)</span>
+                </div>
+                <ul class="cars_specs">
+                    <li><span class="cars_spec-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg></span>2 Passengers</li>
+                    <li><span class="cars_spec-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2"/><circle cx="18" cy="6" r="2"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/><path d="M6 8v8M18 8v3a2 2 0 0 1-2 2H8"/></svg></span>Auto</li>
+                    <li><span class="cars_spec-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M4.9 7l14.2 10M4.9 17 19.1 7"/></svg></span>Air Conditioning</li>
+                    <li><span class="cars_spec-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M4 12h16M14 8h2"/></svg></span>2 Doors</li>
+                </ul>
+                <div class="cars_price">
+                    <span>Price</span>
+                    <p><b>$2,300</b> / day</p>
+                    </div>
+                <a href="#" class="cars_button">Rent Now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </article>
+        </div>
+        <a href="#" class="cars_more">Show all vehicles <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+</section>
+<section class="reviews">
+    <div class="container">
+        <div class="reviews_label">TESTIMONIALS</div>
+        <h2 class="reviews_title">What people say about us?</h2>
+    </div>
+    <div class="reviews_viewport" tabindex="0" aria-label="Customer reviews">
+        <div class="reviews_track">
+            <article class="reviews_card">
+                <div class="reviews_photo">
+                    <img src="img/person 1.png" alt="Adam Wilson" draggable="false">
+                </div>
+                <div class="reviews_body">
+                    <div class="reviews_score">5.0 <span>stars</span></div>
+                    <div class="reviews_stars">★★★★★</div>
+                    <p class="reviews_text">“I've been using your services for a year. Your service is great, I will continue to use your service.”</p>
+                    <div class="reviews_author">
+                        <h3>Adam Wilson</h3>
+                        <span>From New York, US</span>
+                    </div>
+                </div>
+            </article>
+            <article class="reviews_card">
+                <div class="reviews_photo">
+                    <img src="img/person 2.png" alt="Charlie Johnson" draggable="false">
+                </div>
+                <div class="reviews_body">
+                    <div class="reviews_score">5.0 <span>stars</span></div>
+                    <div class="reviews_stars">★★★★★</div>
+                    <p class="reviews_text">“I feel very secure when using caretall's services. Your customer care team is very enthusiastic and the driver is always on time.”</p>
+                    <div class="reviews_author">
+                        <h3>Charlie Johnson</h3>
+                        <span>From New York, US</span>
+                    </div>
+                </div>
+            </article>
+            <article class="reviews_card">
+                <div class="reviews_photo">
+                    <img src="img/person 3.png" alt="Sophia Miller" draggable="false">
+                </div>
+                <div class="reviews_body">
+                    <div class="reviews_score">5.0 <span>stars</span></div>
+                    <div class="reviews_stars">★★★★★</div>
+                    <p class="reviews_text">“Booking was quick and the car arrived right on time. Everything was clean and the driver was very polite.”</p>
+                    <div class="reviews_author">
+                        <h3>Sophia Miller</h3>
+                        <span>From New York, US</span>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+<section class="download" id="download">
+    <div class="container download_inner">
+        <div class="download_content">
+            <div class="download_label">DOWNLOAD</div>
+            <h2 class="download_title">
+                Download Rentcars
+                App for <span>FREE</span>
+            </h2>
+            <p class="download_text">For faster, easier booking and exclusive deals.</p>
+            <div class="download_buttons">
+                <a href="#" class="store_button">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path fill="#00a0ff" d="M3.6 2.2 13.4 12 3.6 21.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/>
+                        <path fill="#00e07a" d="M16.8 8.6 13.4 12 3.6 2.2c.4-.2.8-.2 1.1 0z"/>
+                        <path fill="#ffc800" d="M20.4 10.6c.7.4.7 1.4 0 1.8l-3.6 2L13.4 12l3.4-3.4z"/>
+                        <path fill="#ff3a44" d="M16.8 15.4 4.7 21.8c-.4.2-.8.2-1.1 0L13.4 12z"/>
+                    </svg>
+                    <span><small>GET IT ON</small>Google Play</span>
+                </a>
+                <a href="#" class="store_button">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path fill="#fff" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/>
+                    </svg>
+                    <span><small>Download on the</small>App Store</span>
+                </a>
+            </div>
+        </div>
+        <div class="download_phone">
+            <div class="phone">
+                <div class="phone_status">
+                    <span class="phone_time">10:01</span>
+                    <span class="phone_island"></span>
+                    <span class="phone_icons">
+                        <svg viewBox="0 0 18 12"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5" width="3" height="7" rx="1"/><rect x="10" y="2" width="3" height="10" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1" opacity=".3"/></svg>
+                        <svg viewBox="0 0 16 12"><path d="M8 11.5 5.6 9a3.4 3.4 0 0 1 4.8 0zM2.8 6.2a7.3 7.3 0 0 1 10.4 0l-1.4 1.4a5.3 5.3 0 0 0-7.6 0zM.4 3.8a10.6 10.6 0 0 1 15.2 0l-1.4 1.4a8.6 8.6 0 0 0-12.4 0z"/></svg>
+                        <svg viewBox="0 0 26 12"><rect x=".5" y=".5" width="22" height="11" rx="3" fill="none" stroke="currentColor" opacity=".4"/><rect x="2" y="2" width="12" height="8" rx="2"/><rect x="24" y="4" width="2" height="4" rx="1" opacity=".4"/></svg>
+                    </span>
+                </div>
+                <div class="phone_bar">
+                    <button class="phone_round" aria-label="Back">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>
+                    </button>
+                    <button class="phone_round" aria-label="Favorite">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z"/></svg>
+                    </button>
+                </div>
+                <img class="phone_car" src="img/jaguar.png" alt="Jaguar XEL">
+            </div>
+        </div>
+    </div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="footer">
+    <div class="container footer_inner">
+        <div class="footer_brand">
+            <a href="#header" class="footer_logo">
+                <svg viewBox="0 0 32 32" aria-hidden="true">
+                    <path fill="currentColor" d="M16 2a14 14 0 1 0 0 28 14 14 0 0 0 0-28zm5.5 8.5-7 4.5 7 4.5v3.5l-11-7v-2z"/>
+                </svg>
+                RENTCARS
+            </a>
+            <ul class="footer_contacts">
+                <li>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg>
+                    <span>25566 Hc 1, Glenallen,
+Alaska, 99588, USA</span>
+                </li>
+                <li>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+                    <a href="tel:+603478427312">+603 4784 273 12</a>
+                </li>
+                <li>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 8 8 5 8-5"/></svg>
+                    <a href="mailto:rentcars@gmail.com">rentcars@gmail.com</a>
+                </li>
+            </ul>
+        </div>
+        <nav class="footer_col">
+            <h4>Our Product</h4>
+            <ul>
+                <li><a href="#">Career</a></li>
+                <li><a href="#">Car</a></li>
+                <li><a href="#">Packages</a></li>
+                <li><a href="#">Features</a></li>
+                <li><a href="#">Priceline</a></li>
+            </ul>
+        </nav>
+        <nav class="footer_col">
+            <h4>Resources</h4>
+            <ul>
+                <li><a href="#">Download</a></li>
+                <li><a href="#">Help Centre</a></li>
+                <li><a href="#">Guides</a></li>
+                <li><a href="#">Partner Network</a></li>
+                <li><a href="#">Cruises</a></li>
+                <li><a href="#">Developer</a></li>
+            </ul>
+        </nav>
+        <nav class="footer_col">
+            <h4>About Rentcars</h4>
+            <ul>
+                <li><a href="#">Why choose us</a></li>
+                <li><a href="#">Our Story</a></li>
+                <li><a href="#">Investor Relations</a></li>
+                <li><a href="#">Press Center</a></li>
+                <li><a href="#">Advertise</a></li>
+            </ul>
+        </nav>
+        <div class="footer_col">
+            <h4>Follow Us</h4>
+            <div class="footer_social">
+                <a href="#" aria-label="Facebook">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M15 8h-1.500A1.500 1.500 0 0 0 12 9.500V21M9.500 13H15"/></svg>
+                </a>
+                <a href="#" aria-label="Instagram">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.200" cy="6.800" r=".6" fill="currentColor"/></svg>
+                </a>
+                <a href="#" aria-label="YouTube">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="m10 8.500 5 3.500-5 3.500z"/></svg>
+                </a>
+            </div>
+        </div>
+    </div>
+    <div class="container footer_bottom">
+        Copyright 2023   Rentcars, All Rights Reserved
+    </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html> 
